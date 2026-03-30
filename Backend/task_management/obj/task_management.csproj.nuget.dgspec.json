@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\task_management\\task_management.csproj": {}
+    "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\task_management.csproj": {}
   },
   "projects": {
-    "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Application_Layer\\Application_Layer.csproj": {
+    "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Application_Layer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Application_Layer\\Application_Layer.csproj",
+        "projectUniqueName": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Application_Layer.csproj",
         "projectName": "Application_Layer",
-        "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Application_Layer\\Application_Layer.csproj",
+        "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Application_Layer.csproj",
         "packagesPath": "C:\\Users\\WebDev\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Application_Layer\\obj\\",
+        "outputPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,8 +33,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Domain_Layer\\Domain_Layer.csproj": {
-                "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Domain_Layer\\Domain_Layer.csproj"
+              "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Domain_Layer\\Domain_Layer.csproj": {
+                "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Domain_Layer\\Domain_Layer.csproj"
               }
             }
           }
@@ -92,14 +92,14 @@
         }
       }
     },
-    "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Domain_Layer\\Domain_Layer.csproj": {
+    "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Domain_Layer\\Domain_Layer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Domain_Layer\\Domain_Layer.csproj",
+        "projectUniqueName": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Domain_Layer\\Domain_Layer.csproj",
         "projectName": "Domain_Layer",
-        "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Domain_Layer\\Domain_Layer.csproj",
+        "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Domain_Layer\\Domain_Layer.csproj",
         "packagesPath": "C:\\Users\\WebDev\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Domain_Layer\\obj\\",
+        "outputPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Domain_Layer\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -164,14 +164,14 @@
         }
       }
     },
-    "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Infrastructure_Layer\\Infrastructure_Layer.csproj": {
+    "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Infrastructure_Layer\\Infrastructure_Layer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Infrastructure_Layer\\Infrastructure_Layer.csproj",
+        "projectUniqueName": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Infrastructure_Layer\\Infrastructure_Layer.csproj",
         "projectName": "Infrastructure_Layer",
-        "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Infrastructure_Layer\\Infrastructure_Layer.csproj",
+        "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Infrastructure_Layer\\Infrastructure_Layer.csproj",
         "packagesPath": "C:\\Users\\WebDev\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Infrastructure_Layer\\obj\\",
+        "outputPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Infrastructure_Layer\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -193,11 +193,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Application_Layer\\Application_Layer.csproj": {
-                "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Application_Layer\\Application_Layer.csproj"
+              "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Application_Layer.csproj": {
+                "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Application_Layer.csproj"
               },
-              "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Domain_Layer\\Domain_Layer.csproj": {
-                "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Domain_Layer\\Domain_Layer.csproj"
+              "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Domain_Layer\\Domain_Layer.csproj": {
+                "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Domain_Layer\\Domain_Layer.csproj"
               }
             }
           }
@@ -251,14 +251,14 @@
         }
       }
     },
-    "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\task_management\\task_management.csproj": {
+    "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\task_management.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\task_management\\task_management.csproj",
+        "projectUniqueName": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\task_management.csproj",
         "projectName": "task_management",
-        "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\task_management\\task_management.csproj",
+        "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\task_management.csproj",
         "packagesPath": "C:\\Users\\WebDev\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\task_management\\obj\\",
+        "outputPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -280,11 +280,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Application_Layer\\Application_Layer.csproj": {
-                "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Application_Layer\\Application_Layer.csproj"
+              "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Application_Layer.csproj": {
+                "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Application_Layer.csproj"
               },
-              "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Infrastructure_Layer\\Infrastructure_Layer.csproj": {
-                "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Infrastructure_Layer\\Infrastructure_Layer.csproj"
+              "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Infrastructure_Layer\\Infrastructure_Layer.csproj": {
+                "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Infrastructure_Layer\\Infrastructure_Layer.csproj"
               }
             }
           }

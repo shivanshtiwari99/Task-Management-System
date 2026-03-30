@@ -325,11 +325,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Domain_Layer\\Domain_Layer.csproj",
+      "projectUniqueName": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Domain_Layer\\Domain_Layer.csproj",
       "projectName": "Domain_Layer",
-      "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Domain_Layer\\Domain_Layer.csproj",
+      "projectPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Domain_Layer\\Domain_Layer.csproj",
       "packagesPath": "C:\\Users\\WebDev\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task Management\\Backend\\Domain_Layer\\obj\\",
+      "outputPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Domain_Layer\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
