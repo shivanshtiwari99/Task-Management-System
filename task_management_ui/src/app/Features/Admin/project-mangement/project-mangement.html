@@ -1,0 +1,135 @@
+<div class="container-fluid mt-2">
+
+  <!-- Top Bar -->
+  <div class="row d-flex justify-content-between align-items-center mb-3">
+
+    <div class="col-sm-4 d-flex align-items-center gap-2">
+      <h4>Total Projects</h4>
+      <span class="badge bg-success">{{filteredProjects.length}}</span>
+    </div>
+
+    <div class="col-sm-4 d-flex gap-2">
+      <input type="text" class="form-control" placeholder="Search..." [(ngModel)]="searchText" (input)="filterProjects()">
+
+      <button class="col-sm-4 btn btnAdd text-light" (click)="openAddModal(addModal)">
+        + Add Task
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Table -->
+  <div class="table-responsive">
+    <table class="table table-bordered table-hover text-center">
+
+      <thead class="table-dark">
+        <tr>
+          <th>Sr.No</th>
+          <th>Title</th>
+          <th>Description</th>
+          <th>Start Date</th>
+          <th>Completion Date</th>
+          <th>File</th>
+          <th>Edit</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let p of filteredProjects let i= index">
+          <td>{{i+1}}</td>
+          <td>{{p.p_Title}}</td>
+          <td>{{p.p_Description}}</td>
+          <td>{{p.p_StartDate | date:'dd-MM-yyyy'}}</td>
+          <td>{{p.p_CompletionDate | date:'dd-MM-yyyy'}}</td>
+
+          <td>
+            <a *ngIf="p.p_FilePath"
+               [href]="'https://localhost:7108' + p.p_FilePath"
+               target="_blank">
+              <i class="fa-solid fa-eye text-primary"></i>
+            </a>
+          </td>
+
+          <td>
+            <button class="btn btn-edit text-light btn-sm"
+                    (click)="openEditModal(editModal, p)">
+              <i class="fa fa-pencil"></i>
+            </button>
+          </td>
+
+          <td>
+            <button class="btn btn-danger btn-sm"
+                    (click)="deleteProject(p.p_ID)">
+               <i class="fa fa-trash"></i>
+            </button>
+          </td>
+        </tr>
+      </tbody>
+
+    </table>
+  </div>
+
+</div>
+
+<!-- ADD MODAL -->
+<ng-template #addModal let-modal>
+
+  <div class="modal-header">
+    <h5>Add Project</h5>
+    <button type="button" class="btn-close" (click)="modal.dismiss()"></button>
+  </div>
+
+  <div class="modal-body">
+
+    <div class="row g-3">
+      <input class="form-control" placeholder="Title" [(ngModel)]="projectForm.p_Title">
+      <input class="form-control" placeholder="Description" [(ngModel)]="projectForm.p_Description">
+
+      <input type="date" class="form-control" [(ngModel)]="projectForm.p_StartDate">
+      <input type="date" class="form-control" [(ngModel)]="projectForm.p_CompletionDate">
+
+      <input type="file" class="form-control" (change)="onFileSelected($event)">
+    </div>
+
+  </div>
+
+  <div class="modal-footer">
+    <button class="btn btn-success" (click)="saveProject(modal)">Save</button>
+  </div>
+
+</ng-template>
+
+<!-- EDIT MODAL -->
+<ng-template #editModal let-modal>
+
+  <div class="modal-header">
+    <h5>Update Project</h5>
+    <button type="button" class="btn-close" (click)="modal.dismiss()"></button>
+  </div>
+
+  <div class="modal-body">
+
+    <div class="row g-3">
+      <input class="form-control" [(ngModel)]="projectForm.p_Title">
+      <input class="form-control" [(ngModel)]="projectForm.p_Description">
+
+      <input type="date" class="form-control" [(ngModel)]="projectForm.p_StartDate">
+      <input type="date" class="form-control" [(ngModel)]="projectForm.p_CompletionDate">
+
+      <input type="file" class="form-control" (change)="onFileSelected($event)">
+    </div>
+
+    <a *ngIf="projectForm.p_FilePath"
+       [href]="'https://localhost:7108' + projectForm.p_FilePath"
+       target="_blank">
+      Current File
+    </a>
+
+  </div>
+
+  <div class="modal-footer">
+    <button class="btn btn-success" (click)="updateProject(modal)">Update</button>
+  </div>
+
+</ng-template>

@@ -1,0 +1,241 @@
+<div class="container-fluid mt-2">
+
+  <!-- Top Bar -->
+  <div class="row d-flex justify-content-between align-items-center mb-3">
+
+    <div class="col-sm-4 d-flex align-items-center gap-2">
+      <h4>Total Tasks</h4>
+      <span class="badge bg-success">{{filteredTasks.length}}</span>
+    </div>
+
+    <div class="col-sm-4 d-flex gap-2">
+      <input type="text" class="form-control" placeholder="Search..." [(ngModel)]="searchText" (input)="filterTasks()">
+
+      <button class="col-sm-4 btn btnAdd text-light" (click)="openAddModal(addModal)">
+        + Add Task
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Table -->
+  <div class="table-responsive">
+    <table class="table table-bordered table-hover text-center">
+
+      <thead class="table-dark">
+        <tr>
+          <th>Sr.No</th>
+          <th>Title</th>
+          <th>Employee</th>
+          <th>Project</th>
+          <th>Start Date</th>
+          <th>End Date</th>
+          <th>Status</th>
+          <th>Edit</th>
+          <th>Delete</th>
+          <th>Review</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let t of filteredTasks let i=index">
+          <td>{{i+1}}</td>
+          <td>{{t.t_TaskTitle}}</td>
+          <td>{{t.emp_Name}}</td>
+          <td>{{t.p_Title}}</td>
+          <td>{{t.t_StartDate | date:'dd-MM-yyyy'}}</td>
+          <td>{{t.t_CompletionDate | date:'dd-MM-yyyy'}}</td>
+
+          <td>
+            <span class="badge" [ngClass]="{
+      'bg-success py-2': t.t_TaskStatus === 'completed',
+      'bg-warning p-2': t.t_TaskStatus === 'pending'
+    }">
+              {{ t.t_TaskStatus }}
+            </span>
+          </td>
+
+          <td>
+            <button class="btn btn-edit text-light btn-sm" (click)="openEditModal(editModal, t)">
+              <i class="fa fa-pencil"></i>
+            </button>
+          </td>
+
+          <td>
+            <button class="btn btn-danger btn-sm" (click)="deleteTask(t.t_ID)">
+              <i class="fa fa-trash"></i>
+            </button>
+          </td>
+          <td>
+            <button class="btn btn-primary text-light btn-sm" (click)="openReviewModal(reviewModal, t.t_ID)">
+              Review Task
+            </button>
+          </td>
+
+        </tr>
+      </tbody>
+
+    </table>
+  </div>
+
+</div>
+
+<!-- ADD MODAL -->
+<ng-template #addModal let-modal>
+
+  <div class="modal-header">
+    <h5>Add Task</h5>
+    <button type="button" class="btn-close" (click)="modal.dismiss()"></button>
+  </div>
+
+  <div class="modal-body">
+
+    <div class="row g-3">
+
+      <input class="form-control" placeholder="Task Title" [(ngModel)]="taskForm.t_TaskTitle">
+
+      <!-- Employee Dropdown -->
+      <select class="form-control" [(ngModel)]="taskForm.t_Emp_Id">
+        <option value="">Select Employee</option>
+        <option *ngFor="let e of employees" [value]="e.emp_ID">
+          {{e.emp_Name}}
+        </option>
+      </select>
+
+      <!-- Project Dropdown -->
+      <select class="form-control" [(ngModel)]="taskForm.t_P_ID">
+        <option value="">Select Project</option>
+        <option *ngFor="let p of projects" [value]="p.p_ID">
+          {{p.p_Title}}
+        </option>
+      </select>
+
+      <input type="date" class="form-control" [(ngModel)]="taskForm.t_StartDate">
+
+      <input type="date" class="form-control" [(ngModel)]="taskForm.t_CompletionDate">
+
+    </div>
+
+  </div>
+
+  <div class="modal-footer">
+    <button class="btn btn-success" (click)="saveTask(modal)">Save</button>
+  </div>
+
+</ng-template>
+
+<!-- EDIT MODAL -->
+<ng-template #editModal let-modal>
+
+  <div class="modal-header">
+    <h5>Update Task</h5>
+    <button type="button" class="btn-close" (click)="modal.dismiss()"></button>
+  </div>
+
+  <div class="modal-body">
+
+    <div class="row g-3">
+
+      <input class="form-control" [(ngModel)]="taskForm.t_TaskTitle">
+
+      <!-- Employee Dropdown -->
+      <select class="form-control" [(ngModel)]="taskForm.t_Emp_Id">
+        <option *ngFor="let e of employees" [value]="e.emp_ID">
+          {{e.emp_Name}}
+        </option>
+      </select>
+
+      <!-- Project Dropdown -->
+      <select class="form-control" [(ngModel)]="taskForm.t_P_ID">
+        <option *ngFor="let p of projects" [value]="p.p_ID">
+          {{p.p_Title}}
+        </option>
+      </select>
+
+      <input type="date" class="form-control" [(ngModel)]="taskForm.t_StartDate">
+
+      <input type="date" class="form-control" [(ngModel)]="taskForm.t_CompletionDate">
+
+      <!-- Task Status Dropdown -->
+      <select class="form-control" [(ngModel)]="taskForm.t_TaskStatus">
+        <option value="pending">Pending</option>
+        <option value="completed">Completed</option>
+      </select>
+
+    </div>
+
+  </div>
+
+  <div class="modal-footer">
+    <button class="btn btn-success" (click)="updateTask(modal)">Update</button>
+  </div>
+
+</ng-template>
+
+<!--Review Modal-->
+<ng-template #reviewModal let-modal>
+
+  <!-- Header -->
+  <div class="modal-header custom-header">
+    <h5 class="modal-title">Task Review</h5>
+    <button type="button" class="btn-close" (click)="modal.dismiss()"></button>
+  </div>
+
+  <!-- Body -->
+  <div class="modal-body">
+
+    <div class="grid-box">
+
+      <div class="field-box">
+        <label>Title</label>
+        <p>{{taskForm.t_TaskTitle}}</p>
+      </div>
+
+      <div class="field-box">
+        <label>Employee</label>
+        <p>{{taskForm.emp_Name}}</p>
+      </div>
+
+      <div class="field-box">
+        <label>Project</label>
+        <p>{{taskForm.p_Title}}</p>
+      </div>
+
+      <div class="field-box">
+        <label>Status</label>
+        <p class="status">{{taskForm.t_TaskStatus}}</p>
+      </div>
+
+      <div class="field-box">
+        <label>Start Date</label>
+        <p>{{taskForm.t_StartDate | date:'mediumDate'}}</p>
+      </div>
+
+      <div class="field-box">
+        <label>End Date</label>
+        <p>{{taskForm.t_CompletionDate | date:'mediumDate'}}</p>
+      </div>
+
+    </div>
+
+    <!-- 🔥 Comment Box (Full Width) -->
+    <div class="field-box comment-box mt-3">
+      <label>Employee Comment</label>
+      <p>{{taskForm.t_Comment || 'No Comment Available'}}</p>
+    </div>
+
+    <div class="field-box comment-box mt-3">
+      <label>Enter Reason</label>
+      <input type="text" class="form-control" [(ngModel)]="taskForm.Comment"/>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="modal-footer custom-footer">
+    <button class="btn btn-light" (click)="modal.dismiss()">Cancel</button>
+    <button class="btn btn-warning" (click)="reassignTask()">Reassign</button>
+    <button class="btn btn-success" (click)="completeTaskAdmin()">Complete</button>
+  </div>
+
+</ng-template>

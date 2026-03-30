@@ -1,0 +1,63 @@
+
+<div class="container-fluid mt-3">
+
+  <!-- Top Bar -->
+  <div class="d-flex justify-content-between align-items-center mb-3">
+
+    <div class="d-flex align-items-center gap-2">
+      <h4>Total Tasks</h4>
+      <span class="badge bg-success">{{filteredTasks.length}}</span>
+    </div>
+
+    <div class="d-flex gap-2">
+      <input type="text" class="form-control" placeholder="Search..." [(ngModel)]="searchText" (input)="filterTasks()">
+
+      
+    </div>
+
+  </div>
+
+  <!-- Table -->
+  <div class="table-responsive">
+    <table class="table table-bordered table-hover text-center">
+
+      <thead class="table-dark">
+        <tr>
+          <th>Sr.No</th>
+          <th>Title</th>
+          <th>Employee</th>
+          <th>Project</th>
+          <th>Start Date</th>
+          <th>End Date</th>
+          <th>Status</th>
+          
+          
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let t of filteredTasks let i=index">
+          <td>{{i+1}}</td>
+          <td>{{t.t_TaskTitle}}</td>
+          <td>{{t.emp_Name}}</td>
+          <td>{{t.p_Title}}</td>
+          <td>{{t.t_StartDate | date:'dd-MM-yyyy'}}</td>
+          <td>{{t.t_CompletionDate | date:'dd-MM-yyyy'}}</td>
+
+          <td>
+            <span class="badge bg-success p-2">
+              {{t.t_TaskStatus}}
+            </span>
+          </td>
+
+          
+          
+
+        </tr>
+      </tbody>
+
+    </table>
+  </div>
+
+</div>
+

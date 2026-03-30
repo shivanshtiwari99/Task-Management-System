@@ -1,0 +1,85 @@
+<div class="container-fluid dashboard-container">
+
+  <!-- Cards -->
+  <div class="row g-4 mb-4">
+
+    <div class="col-md-4">
+      <div class="dashboard-card total" (click)="navigate('all')">
+        <div class="card-content">
+          <i class="fa fa-layer-group fs-2" style="color: #6a82fb;"></i>
+          <div class="mx-auto">
+            <h3 class="card-title fs-3 text-center">Total Tasks</h3>
+            <h2 class="text-center fs-2 mt-3">{{data?.totalTasks}}</h2>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="dashboard-card pending" (click)="navigate('pending')">
+        <div class="card-content">
+          <i class="fa fa-hourglass-half fs-2" style="color: #f7b731;"></i>
+          <div class="mx-auto">
+            <h3 class="card-title fs-3">Pending Tasks</h3>
+            <h2 class="text-center fs-2 mt-3">{{data?.pendingTasks}}</h2>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="dashboard-card completed" (click)="navigate('completed')">
+        <div class="card-content">
+          <i class="fa fa-check-circle fs-2" style="color: #20bf6b;"></i>
+          <div class="mx-auto">
+            <h3 class="card-title fs-3">Completed Tasks</h3>
+            <h2 class="text-center fs-2 mt-3">{{data?.completedTasks}}</h2>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="dashboard-card pending" (click)="navigate('rejected')">
+        <div class="card-content">
+          <i class="fa fa-hourglass-half fs-2" style="color: #f7b731;"></i>
+          <div class="mx-auto">
+            <h3 class="card-title fs-3">Rejected Tasks</h3>
+            <h2 class="text-center fs-2 mt-3">{{data?.rejectedTasks}}</h2>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Charts -->
+  <div class="row g-4 mt-5">
+
+    <div class="col-md-6">
+      <div class="chart-card">
+        <div class="chart-header">
+          <p>Tasks Status</p>
+          <i class="fa fa-chart-bar"></i>
+        </div>
+        <canvas id="taskBarChart"></canvas>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="chart-card">
+        <div class="chart-header">
+          <p>Tasks Overview</p>
+          <i class="fa fa-chart-line"></i>
+        </div>
+        <canvas id="taskLineChart"></canvas>
+      </div>
+    </div>
+
+  </div>
+
+</div>

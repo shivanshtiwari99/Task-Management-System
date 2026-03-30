@@ -1,0 +1,61 @@
+<div class="admin-container">
+
+    <nav class="navbar admin-navbar px-3">
+        <button class="btn btn-light d-lg-none me-2" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#sidebar">
+            <i class="fa fa-bars"></i>
+        </button>
+
+        <h3 class="navbar-brand fs-4 text-light ms-2"><i class="fa-solid fa-lock"></i> Admin Panel</h3>
+    </nav>
+
+    <div class="admin-body">
+
+        <div class="offcanvas offcanvas-start admin-sidebar" tabindex="-1" id="sidebar">
+
+            <div class="offcanvas-header d-lg-none">
+                <h5 class="offcanvas-title">Menu</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+            </div>
+
+            <div class="offcanvas-body">
+                <ul class="nav flex-column sidebar-menu">
+
+                    <a class="nav-link" routerLink="/admin/dashboard">
+                        <i class="fa fa-home"></i> <span>Dashboard</span>
+                    </a>
+
+                    <a class="nav-link" routerLink="/admin/employees">
+                        <i class="fa fa-users"></i> <span>Employees</span>
+                    </a>
+
+                    <a class="nav-link" routerLink="/admin/projects">
+                        <i class="fa fa-folder"></i> <span>Projects</span>
+                    </a>
+
+                    <a class="nav-link" routerLink="/admin/tasks">
+                        <i class="fa fa-tasks"></i> <span>All Tasks</span>
+                    </a>
+                    <a class="nav-link" routerLink="/admin/pendingtasks">
+                        <i class="fa-solid fa-hourglass-half"></i> <span>Pending Tasks</span>
+                    </a>
+                    <a class="nav-link" routerLink="/admin/completedtasks">
+                        <i class="fa-solid fa-check"></i> <span>Completed Tasks</span>
+                    </a>
+
+                    <a class="nav-link logout" (click)="logout()">
+                        <i class="fa fa-sign-out-alt"></i> <span>Logout</span>
+                    </a>
+
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="admin-content p-4">
+            <router-outlet></router-outlet>
+        </div>
+
+    </div>
+
+</div>

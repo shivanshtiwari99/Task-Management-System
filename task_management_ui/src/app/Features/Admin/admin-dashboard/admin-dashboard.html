@@ -1,0 +1,81 @@
+<div class="container-fluid dashboard-container">
+  <div class="row g-4 mb-4">
+
+    <!-- Employees -->
+    <div class="col-md-3">
+      <div class="dashboard-card border-emp" (click)="navigate('emp')">
+        <div class="card-body text-center">
+          <p class="card-title">Total Employees</p>
+          <h3 class="card-value">{{data?.totalEmployees}}</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Projects -->
+    <div class="col-md-3">
+      <div class="dashboard-card border-proj" (click)="navigate('proj')">
+        <div class="card-body text-center">
+          <p class="card-title">Total Projects</p>
+          <h3 class="card-value">{{data?.totalProjects}}</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tasks -->
+    <div class="col-md-3">
+      <div class="dashboard-card border-task" (click)="navigate('task')">
+        <div class="card-body text-center">
+          <p class="card-title">Total Tasks</p>
+          <h3 class="card-value">{{data?.totalTasks}}</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pending -->
+    <div class="col-md-3">
+      <div class="dashboard-card border-pending" (click)="navigate('pendingtask')">
+        <div class="card-body text-center">
+          <p class="card-title">Pending Tasks</p>
+          <h3 class="card-value">{{data?.pendingTasks}}</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Completed -->
+    <div class="col-md-3">
+      <div class="dashboard-card border-completed" (click)="navigate('completedtask')">
+        <div class="card-body text-center">
+          <p class="card-title">Completed Tasks</p>
+          <h3 class="card-value">{{data?.completedTasks}}</h3>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Charts -->
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="chart-card">
+        <p class="chart-title fw-bold">Employees vs Projects vs Tasks</p>
+        <canvas id="empChart"></canvas>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="chart-card">
+        <p class="chart-title fw-bold">Task Status</p>
+        <canvas id="taskChart"></canvas>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="chart-card">
+        <p class="chart-title fw-bold">Overall Overview</p>
+        <canvas id="overviewChart"></canvas>
+      </div>
+    </div>
+
+  </div>
+
+</div>

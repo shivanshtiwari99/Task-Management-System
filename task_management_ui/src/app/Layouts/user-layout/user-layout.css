@@ -1,0 +1,84 @@
+/* Navbar */
+.user-navbar {
+  background: linear-gradient(135deg, #5572b4, #6a82fb);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Layout */
+.user-body {
+  display: flex;
+}
+
+/* Sidebar */
+.user-sidebar {
+  background: #ffffff;
+  width: 250px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+}
+
+/* Menu spacing */
+.sidebar-menu {
+  gap: 10px;
+}
+
+/* Links */
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #444;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 12px 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+/* Icons */
+.nav-link i {
+  font-size: 18px;
+  color: #4b6cb7;
+  transition: 0.3s;
+}
+
+/* Hover */
+.nav-link:hover {
+  background: #eef2ff;
+  color: #4b6cb7;
+  transform: scale(1.05);
+}
+
+/* Icon hover */
+.nav-link:hover i {
+  color: #6a82fb;
+}
+
+/* Logout */
+.logout:hover {
+  background: #ffe6e6;
+  color: #dc3545;
+}
+
+/* Content */
+.user-content {
+  background-color: #f4f6f9;
+  min-height: calc(100vh - 56px);
+  flex: 1;
+  border-radius: 10px;
+}
+
+/* Desktop Fix */
+@media (min-width: 992px) {
+  .offcanvas {
+    visibility: visible !important;
+    transform: none !important;
+    position: relative;
+    border-right: 1px solid #eee;
+  }
+
+  .offcanvas-backdrop {
+    display: none;
+  }
+}

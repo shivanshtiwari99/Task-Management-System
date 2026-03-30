@@ -1,0 +1,52 @@
+<div class="container-fluid mt-4">
+
+  <div *ngIf="loading" class="text-center mt-5">
+    <div class="spinner-border text-primary"></div>
+  </div>
+
+  <div *ngIf="!loading && tasks.length === 0" class="text-center mt-5 text-muted">
+    No Tasks Found
+  </div>
+
+  <div class="row g-4" *ngIf="!loading && tasks.length > 0">
+
+    <div class="col-xl-4 col-lg-6 col-md-6" *ngFor="let task of tasks">
+      <div class="task-card">
+
+        <div class="task-header">
+          <h5 class="task-title">{{ task.t_TaskTitle }}</h5>
+          <span 
+            class="status-badge"
+            [ngClass]="{
+              'completed': task.t_TaskStatus === 'Completed',
+              'pending': task.t_TaskStatus === 'Pending'
+            }">
+            {{ task.t_TaskStatus }}
+          </span>
+        </div>
+
+        <hr />
+
+        <div class="task-body">
+          <div class="task-row">
+            <span class="label">Project</span>
+            <span class="value">{{ task.p_Title }}</span>
+          </div>
+
+          <div class="task-row">
+            <span class="label">Start Date</span>
+            <span class="value">{{ task.t_StartDate | date:'mediumDate' }}</span>
+          </div>
+
+          <div class="task-row">
+            <span class="label">End Date</span>
+            <span class="value">{{ task.t_CompletionDate | date:'mediumDate' }}</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</div>

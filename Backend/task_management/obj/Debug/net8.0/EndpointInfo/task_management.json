@@ -1,0 +1,929 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "task_management",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Auth/login": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Count/dashcount": {
+      "get": {
+        "tags": [
+          "Count"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/empCount/empdashcount": {
+      "get": {
+        "tags": [
+          "empCount"
+        ],
+        "parameters": [
+          {
+            "name": "Emp_Id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "T_EMP_ID",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Employee/register": {
+      "post": {
+        "tags": [
+          "Employee"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Emp_Name": {
+                    "type": "string"
+                  },
+                  "Emp_Email": {
+                    "type": "string"
+                  },
+                  "Emp_DOB": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "Emp_Mobile": {
+                    "type": "string"
+                  },
+                  "Emp_Gender": {
+                    "type": "string"
+                  },
+                  "Emp_Address": {
+                    "type": "string"
+                  },
+                  "Emp_ProfilePath": {
+                    "type": "string"
+                  },
+                  "Emp_Profile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "Emp_Name": {
+                  "style": "form"
+                },
+                "Emp_Email": {
+                  "style": "form"
+                },
+                "Emp_DOB": {
+                  "style": "form"
+                },
+                "Emp_Mobile": {
+                  "style": "form"
+                },
+                "Emp_Gender": {
+                  "style": "form"
+                },
+                "Emp_Address": {
+                  "style": "form"
+                },
+                "Emp_ProfilePath": {
+                  "style": "form"
+                },
+                "Emp_Profile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Employee/list": {
+      "get": {
+        "tags": [
+          "Employee"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Employee/update": {
+      "put": {
+        "tags": [
+          "Employee"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Emp_ID": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "Emp_Name": {
+                    "type": "string"
+                  },
+                  "Emp_DOB": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "Emp_Mobile": {
+                    "type": "string"
+                  },
+                  "Emp_Gender": {
+                    "type": "string"
+                  },
+                  "Emp_Address": {
+                    "type": "string"
+                  },
+                  "Emp_ProfilePath": {
+                    "type": "string"
+                  },
+                  "Emp_Profile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "Emp_ID": {
+                  "style": "form"
+                },
+                "Emp_Name": {
+                  "style": "form"
+                },
+                "Emp_DOB": {
+                  "style": "form"
+                },
+                "Emp_Mobile": {
+                  "style": "form"
+                },
+                "Emp_Gender": {
+                  "style": "form"
+                },
+                "Emp_Address": {
+                  "style": "form"
+                },
+                "Emp_ProfilePath": {
+                  "style": "form"
+                },
+                "Emp_Profile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Employee/delete/{id}": {
+      "delete": {
+        "tags": [
+          "Employee"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/empTask/empassigned": {
+      "get": {
+        "tags": [
+          "empTask"
+        ],
+        "parameters": [
+          {
+            "name": "Emp_Id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/empTask/emppending": {
+      "get": {
+        "tags": [
+          "empTask"
+        ],
+        "parameters": [
+          {
+            "name": "Emp_Id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/empTask/empcompleted": {
+      "get": {
+        "tags": [
+          "empTask"
+        ],
+        "parameters": [
+          {
+            "name": "Emp_Id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/empTask/comment": {
+      "put": {
+        "tags": [
+          "empTask"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskCommentDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskCommentDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskCommentDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/empTask/rejected": {
+      "get": {
+        "tags": [
+          "empTask"
+        ],
+        "parameters": [
+          {
+            "name": "T_EMP_ID",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Project/add": {
+      "post": {
+        "tags": [
+          "Project"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "P_Title": {
+                    "type": "string"
+                  },
+                  "P_Description": {
+                    "type": "string"
+                  },
+                  "P_StartDate": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "P_CompletionDate": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "P_FilePath": {
+                    "type": "string"
+                  },
+                  "File": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "P_Title": {
+                  "style": "form"
+                },
+                "P_Description": {
+                  "style": "form"
+                },
+                "P_StartDate": {
+                  "style": "form"
+                },
+                "P_CompletionDate": {
+                  "style": "form"
+                },
+                "P_FilePath": {
+                  "style": "form"
+                },
+                "File": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Project/update": {
+      "put": {
+        "tags": [
+          "Project"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "P_ID": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "P_Title": {
+                    "type": "string"
+                  },
+                  "P_Description": {
+                    "type": "string"
+                  },
+                  "P_StartDate": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "P_CompletionDate": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "P_FilePath": {
+                    "type": "string"
+                  },
+                  "File": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "P_ID": {
+                  "style": "form"
+                },
+                "P_Title": {
+                  "style": "form"
+                },
+                "P_Description": {
+                  "style": "form"
+                },
+                "P_StartDate": {
+                  "style": "form"
+                },
+                "P_CompletionDate": {
+                  "style": "form"
+                },
+                "P_FilePath": {
+                  "style": "form"
+                },
+                "File": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Project/list": {
+      "get": {
+        "tags": [
+          "Project"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Project/delete/{id}": {
+      "delete": {
+        "tags": [
+          "Project"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Task/add": {
+      "post": {
+        "tags": [
+          "Task"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskCreateDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskCreateDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskCreateDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Task/update": {
+      "put": {
+        "tags": [
+          "Task"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskUpdateDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskUpdateDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskUpdateDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Task/ustatus": {
+      "put": {
+        "tags": [
+          "Task"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskCommentDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskCommentDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskCommentDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Task/delete/{id}": {
+      "delete": {
+        "tags": [
+          "Task"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Task/list": {
+      "get": {
+        "tags": [
+          "Task"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Task/get/{id}": {
+      "get": {
+        "tags": [
+          "Task"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Task/addRejected": {
+      "post": {
+        "tags": [
+          "Task"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RejectedTaskDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RejectedTaskDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RejectedTaskDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/WeatherForecast": {
+      "get": {
+        "tags": [
+          "WeatherForecast"
+        ],
+        "operationId": "GetWeatherForecast",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "LoginDTO": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RejectedTaskDTO": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "t_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "t_EMP_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "comment": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "TaskCommentDTO": {
+        "type": "object",
+        "properties": {
+          "t_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "t_Comment": {
+            "type": "string",
+            "nullable": true
+          },
+          "t_TaskStatus": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "TaskCreateDTO": {
+        "type": "object",
+        "properties": {
+          "t_TaskTitle": {
+            "type": "string",
+            "nullable": true
+          },
+          "t_Emp_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "t_P_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "t_StartDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "t_CompletionDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "t_TaskStatus": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "TaskUpdateDTO": {
+        "type": "object",
+        "properties": {
+          "t_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "t_TaskTitle": {
+            "type": "string",
+            "nullable": true
+          },
+          "t_Emp_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "t_P_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "t_StartDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "t_CompletionDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "t_Status": {
+            "type": "boolean"
+          },
+          "t_TaskStatus": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "WeatherForecast": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "temperatureC": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "temperatureF": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "summary": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

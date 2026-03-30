@@ -1,0 +1,57 @@
+<div class="user-container">
+    <nav class="navbar user-navbar px-3">
+        <button class="btn btn-light d-lg-none me-2" type="button"
+            data-bs-toggle="offcanvas" data-bs-target="#userSidebar">
+            <i class="fa fa-bars"></i>
+        </button>
+
+        <span class="navbar-brand fs-3 text-light ms-3"><i class="fa-solid fa-clipboard-user"></i> Employee Panel</span>
+    </nav>
+
+    <div class="user-body">
+
+        <div class="offcanvas offcanvas-start user-sidebar" tabindex="-1" id="userSidebar">
+
+            <div class="offcanvas-header d-lg-none">
+                <h5 class="offcanvas-title">Menu</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+            </div>
+
+            <div class="offcanvas-body">
+                <ul class="nav flex-column sidebar-menu">
+
+                    <a class="nav-link" routerLink="/emp/empdashboard">
+                        <i class="fa fa-chart-line"></i> <span>Dashboard</span>
+                    </a>
+
+                    <a class="nav-link" routerLink="/emp/assigned">
+                        <i class="fa fa-tasks"></i> <span>Assigned Tasks</span>
+                    </a>
+
+                    <a class="nav-link" routerLink="/emp/pending">
+                        <i class="fa fa-hourglass-half"></i> <span>Pending Tasks</span>
+                    </a>
+
+                    <a class="nav-link" routerLink="/emp/completed">
+                        <i class="fa fa-check-circle"></i> <span>Completed Tasks</span>
+                    </a>
+                    <a class="nav-link" routerLink="/emp/rejected">
+                        <i class="fa fa-x"></i> <span>Rejected Tasks</span>
+                    </a>
+
+                    <a class="nav-link logout" (click)="logout()">
+                        <i class="fa fa-sign-out-alt"></i> <span>Logout</span>
+                    </a>
+
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="user-content p-4">
+            <router-outlet></router-outlet>
+        </div>
+
+    </div>
+
+</div>

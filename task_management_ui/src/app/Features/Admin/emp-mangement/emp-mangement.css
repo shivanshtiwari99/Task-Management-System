@@ -1,0 +1,15 @@
+table {
+  background: white;
+}
+
+input, select {
+  margin-bottom: 10px;
+}
+.btnAdd
+{
+  background-color: #198754;
+}
+.btn-edit
+{
+  background-color: #53c2a0;
+}

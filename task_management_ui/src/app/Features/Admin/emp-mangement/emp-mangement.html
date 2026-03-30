@@ -1,0 +1,140 @@
+<div class="container-fluid mt-2">
+
+  <!-- Top Bar -->
+  <div class="row d-flex justify-content-between align-items-center mb-2">
+
+    <div class="col-sm-4 d-flex align-items-center gap-2">
+      <h4>Total Employees</h4>
+      <span class="badge bg-success">{{filteredEmployees.length}}</span>
+    </div>
+
+    <div class="col-sm-4 d-flex gap-2">
+      <input type="text" class="form-control" placeholder="Search..." [(ngModel)]="searchText"
+        (input)="filterEmployees()">
+
+      <input type="button" value="+ Add Task" 
+      class="col-sm-4 btn btnAdd text-light" (click)="openAddModal(addModal)" />
+    </div>
+
+  </div>
+
+  <!-- Table -->
+  <div class="table-responsive">
+    <table class="table table-bordered table-hover text-center">
+
+      <thead class="table-dark">
+        <tr>
+          <th>Sr.No</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>DOB</th>
+          <th>Mobile</th>
+          <th>Gender</th>
+          <th>Address</th>
+          <th>Profile</th>
+          <th>Edit</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let emp of filteredEmployees let i=index">
+          <td>{{i+1}}</td>
+          <td>{{emp.emp_Name}}</td>
+          <td>{{emp.emp_Email}}</td>
+          <td>{{emp.emp_DOB | date:'dd-MM-yyyy' }}</td>
+          <td>{{emp.emp_Mobile}}</td>
+          <td>{{emp.emp_Gender}}</td>
+          <td>{{emp.emp_Address}}</td>
+          <td>
+            <img [src]="'https://localhost:7108' + emp.emp_ProfilePath" width="50" height="50" alt="image"
+              style="border-radius:50%; object-fit:cover;">
+          </td>
+          <td>
+            <button class="btn btn-edit text-light btn-sm" (click)="openEditModal(editModal, emp)">
+              <i class="fa fa-pencil"></i>
+            </button>
+          </td>
+          <td><button class="btn btn-danger btn-sm" (click)="deleteEmployee(emp.emp_ID)">
+              <i class="fa fa-trash"></i>
+            </button>
+          </td>
+        </tr>
+      </tbody>
+
+    </table>
+  </div>
+
+</div>
+
+<!-- Modal -->
+<!-- ADD MODAL -->
+<ng-template #addModal let-modal>
+
+  <div class="modal-header">
+    <h5>Add Employee</h5>
+    <button type="button" class="btn-close" (click)="modal.dismiss()"></button>
+  </div>
+
+  <div class="modal-body">
+
+    <div class="row g-3">
+
+      <input class="form-control" placeholder="Name" [(ngModel)]="empForm.emp_Name">
+      <input class="form-control" placeholder="Email" [(ngModel)]="empForm.emp_Email">
+      <input type="date" class="form-control" [(ngModel)]="empForm.emp_DOB">
+      <input class="form-control" placeholder="Mobile" [(ngModel)]="empForm.emp_Mobile">
+
+      <select class="form-control" [(ngModel)]="empForm.emp_Gender">
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+      </select>
+
+      <input class="form-control" placeholder="Address" [(ngModel)]="empForm.emp_Address">
+      <input type="file" class="form-control" (change)="onFileSelected($event)">
+    </div>
+
+  </div>
+
+  <div class="modal-footer">
+    <button class="btn btn-success" (click)="saveEmployee(modal)">Save</button>
+  </div>
+
+</ng-template>
+
+<!-- EDIT MODAL -->
+<ng-template #editModal let-modal>
+
+  <div class="modal-header">
+    <h5>Update Employee</h5>
+    <button type="button" class="btn-close" (click)="modal.dismiss()"></button>
+  </div>
+
+  <div class="modal-body">
+
+    <div class="row g-3">
+
+      <input class="form-control" [(ngModel)]="empForm.emp_Name">
+      <input class="form-control" readonly [(ngModel)]="empForm.emp_Email">
+      <input type="date" class="form-control" [(ngModel)]="empForm.emp_DOB">
+      <input class="form-control" [(ngModel)]="empForm.emp_Mobile">
+
+      <select class="form-control" [(ngModel)]="empForm.emp_Gender">
+        <option>Male</option>
+        <option>Female</option>
+      </select>
+
+      <input class="form-control" [(ngModel)]="empForm.emp_Address">
+      <input type="file" class="form-control" (change)="onFileSelected($event)">
+    </div>
+    <img *ngIf="empForm.emp_ProfilePath" [src]="'https://localhost:7108' + empForm.emp_ProfilePath" width="80"
+      height="80" style="border-radius:50%; margin-bottom:10px;">
+
+  </div>
+
+  <div class="modal-footer">
+    <button class="btn btn-success" (click)="updateEmployee(modal)">Update</button>
+  </div>
+
+</ng-template>

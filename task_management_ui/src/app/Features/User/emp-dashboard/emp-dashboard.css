@@ -1,0 +1,108 @@
+/* Container */
+.dashboard-container {
+  padding: 10px;
+}
+
+/* Cards */
+.dashboard-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Card Layout */
+.card-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Title */
+.card-title {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 5px;
+}
+
+/* Value */
+.dashboard-card h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Icon */
+.card-icon {
+  font-size: 30px;
+  opacity: 0.2;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.dashboard-card:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.dashboard-card:hover .card-icon {
+  opacity: 0.5;
+  transform: scale(1.01);
+}
+
+/* Color Variants */
+.dashboard-card.total {
+  border-left: 5px solid #6a82fb;
+}
+
+.dashboard-card.pending {
+  border-left: 5px solid #f7b731;
+}
+
+.dashboard-card.completed {
+  border-left: 5px solid #20bf6b;
+}
+
+/* Chart Card */
+.chart-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 15px;
+  height: 250px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  transition: 0.3s;
+}
+
+/* Chart hover */
+.chart-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Chart Header */
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.chart-header p {
+  margin: 0;
+  font-weight: 600;
+  color: #444;
+}
+
+.chart-header i {
+  color: #6a82fb;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard-card h2 {
+    font-size: 22px;
+  }
+}

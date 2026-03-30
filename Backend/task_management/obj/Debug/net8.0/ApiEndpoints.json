@@ -1,0 +1,497 @@
+[
+  {
+    "ContainingType": "task_management.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "login",
+        "Type": "Application_Layer.DTOs.LoginDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.CountController",
+    "Method": "DashboardCount",
+    "RelativePath": "api/Count/dashcount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Employee.empCountController",
+    "Method": "DashboardCount",
+    "RelativePath": "api/empCount/empdashcount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Emp_Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "T_EMP_ID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.EmployeeController",
+    "Method": "DeleteEmployee",
+    "RelativePath": "api/Employee/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.EmployeeController",
+    "Method": "GetEmployees",
+    "RelativePath": "api/Employee/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.EmployeeController",
+    "Method": "Register",
+    "RelativePath": "api/Employee/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Emp_Name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_DOB",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_Mobile",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_Gender",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_Address",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_ProfilePath",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_Profile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.EmployeeController",
+    "Method": "UpdateEmployee",
+    "RelativePath": "api/Employee/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Emp_ID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_Name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_DOB",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_Mobile",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_Gender",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_Address",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_ProfilePath",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Emp_Profile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Employee.empTaskController",
+    "Method": "UpdateComment",
+    "RelativePath": "api/empTask/comment",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "com",
+        "Type": "Application_Layer.DTOs.TaskCommentDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Employee.empTaskController",
+    "Method": "GetAllTasks",
+    "RelativePath": "api/empTask/empassigned",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Emp_Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Employee.empTaskController",
+    "Method": "GetCompletedTasks",
+    "RelativePath": "api/empTask/empcompleted",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Emp_Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Employee.empTaskController",
+    "Method": "GetPendingTasks",
+    "RelativePath": "api/empTask/emppending",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Emp_Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Employee.empTaskController",
+    "Method": "GetRejected",
+    "RelativePath": "api/empTask/rejected",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "T_EMP_ID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.ProjectController",
+    "Method": "AddProject",
+    "RelativePath": "api/Project/add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "P_Title",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "P_Description",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "P_StartDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "P_CompletionDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "P_FilePath",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "File",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.ProjectController",
+    "Method": "DeleteProject",
+    "RelativePath": "api/Project/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.ProjectController",
+    "Method": "GetAllProjects",
+    "RelativePath": "api/Project/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.ProjectController",
+    "Method": "UpdateProject",
+    "RelativePath": "api/Project/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "P_ID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "P_Title",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "P_Description",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "P_StartDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "P_CompletionDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "P_FilePath",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "File",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.TaskController",
+    "Method": "AddTask",
+    "RelativePath": "api/Task/add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "task",
+        "Type": "Application_Layer.DTOs.TaskCreateDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.TaskController",
+    "Method": "AddRejectedTask",
+    "RelativePath": "api/Task/addRejected",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rejT",
+        "Type": "Application_Layer.DTOs.RejectedTaskDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.TaskController",
+    "Method": "DeleteTask",
+    "RelativePath": "api/Task/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.TaskController",
+    "Method": "GetTaskById",
+    "RelativePath": "api/Task/get/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.TaskController",
+    "Method": "GetAllTasks",
+    "RelativePath": "api/Task/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.TaskController",
+    "Method": "UpdateTask",
+    "RelativePath": "api/Task/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "task",
+        "Type": "Application_Layer.DTOs.TaskUpdateDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.Admin.TaskController",
+    "Method": "updateTaskStatus",
+    "RelativePath": "api/Task/ustatus",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "st",
+        "Type": "Application_Layer.DTOs.TaskCommentDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task_management.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[task_management.WeatherForecast, task_management, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

@@ -1,0 +1,55 @@
+.dashboard-container {
+  padding: 20px;
+  background: #f4f6f9;
+}
+
+/* Card */
+.dashboard-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  max-height: 140px;
+  min-height: 140px;;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* Left Color Strip */
+.dashboard-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 6px;
+  border-radius: 14px 0 0 14px;
+}
+
+/* Colors */
+.border-emp::before { background: #3498db; }
+.border-proj::before { background: #9b59b6; }
+.border-task::before { background: #f39c12; }
+.border-pending::before { background: #e74c3c; }
+.border-completed::before { background: #2ecc71; }
+
+/* Title */
+.card-title {
+  font-size: 20px;   /* 👈 font bada */
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 10px;
+}
+
+/* Value */
+.card-value {
+  font-size: 34px;
+  font-weight: 700;
+  color: #2c3e50;
+}
