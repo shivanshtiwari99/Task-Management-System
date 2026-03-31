@@ -6,11 +6,15 @@
 
 ::ng-deep .modal-content {
   border-radius: 10px;
-  padding: 8px;
+  padding: 0px;
+}
+::ng-deep .modal-header{
+  background-color: #08c78e;
+  color:white;
 }
 
-::ng-deep .modal-body {
-  padding: 10px;
+::ng-deep .modal-body,.modal-footer {
+  padding: 10px 30px;
 }
 
 /* 🔹 Remove extra spacing */

@@ -14,7 +14,7 @@ import Swal from 'sweetalert2';
 export class RejectedTaskComponent implements OnInit {
 
   tasks: any[] = [];
-  T_Emp_Id: number = 0;
+  Emp_Id: number = 0;
   loading: boolean = true;
 
   showModal: boolean = false;
@@ -27,12 +27,14 @@ export class RejectedTaskComponent implements OnInit {
   ) {}
 
   ngOnInit(): void {
-    this.T_Emp_Id = this.taskService.getEmpIdFromToken();
+    this.Emp_Id = this.taskService.getEmpIdFromToken();
+    
     this.loadTasks();
   }
 
   loadTasks() {
-    this.taskService.getRejectedTask(this.T_Emp_Id).subscribe({
+    
+    this.taskService.getRejectedTask(this.Emp_Id).subscribe({
       next: (res: any) => {
         this.tasks = res;
         this.loading = false;

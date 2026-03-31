@@ -178,7 +178,6 @@ getTaskById(t_id: number) {
 
 // 🔹 Future use
 reassignTask() {
-  console.log('Reassign clicked', this.taskForm);
   Swal.fire({
     title: 'Are you sure?',
     text: 'Do you want to Reassign this task?',
@@ -235,9 +234,6 @@ completeTaskAdmin() {
                 this.getTasks();
                 this.modalService.dismissAll();
               });
-            
-         
-
         },
         error: () => {
           Swal.fire('Error', 'Update Failed', 'error');

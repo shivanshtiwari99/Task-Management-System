@@ -90,9 +90,35 @@ getTaskById(t_id: number) {
 
 // 🔹 Future use
 reassignTask() {
-  console.log('Reassign clicked', this.taskForm);
+  Swal.fire({
+    title: 'Are you sure?',
+    text: 'Do you want to Reassign this task?',
+    icon: 'warning',
+    showCancelButton: true,
+    confirmButtonText: 'Yes, Reassign',
+    cancelButtonText: 'No'
+  }).then((result)=>{
+    if(result.isConfirmed){
+      const payload = {
+        T_ID:this.taskForm.t_ID,
+        T_EMP_ID:this.taskForm.t_Emp_Id,
+        Comment:this.taskForm.Comment
+      };
+      this.taskService.addRejectedTask(payload).subscribe({
+        next:(res)=>{
+        Swal.fire('Success', 'Task Reassign Successfully', 'success')
+        .then(()=>{
+              this.getCount();
+          this.modalService.dismissAll();
+        })
+        },
+        error: () => {
+          Swal.fire('Error', 'Already Exists', 'error');
+        }
+      });
+    }
+  })
 }
-
 completeTaskAdmin() {
 
   Swal.fire({
@@ -106,18 +132,22 @@ completeTaskAdmin() {
 
     if (result.isConfirmed) {
 
+      const T_ID = this.taskForm.t_ID;  
       const payload = {
-        T_ID: this.taskForm.t_ID   
+        T_ID: T_ID
       };
 
       this.taskService.updateTaskStatus(payload).subscribe({
         next: (res) => {
-          Swal.fire('Success', 'Task Completed Successfully', 'success')
-          .then(()=>{
-              this.getCount();
-          this.modalService.dismissAll();
-          })
-          
+              
+              Swal.fire('Success','Task Completed Successfully', 'success')
+              .then(()=>{
+                this.getCount();
+                this.modalService.dismissAll();
+              });
+            
+         
+
         },
         error: () => {
           Swal.fire('Error', 'Update Failed', 'error');

@@ -64,8 +64,16 @@ export class EmpMangement implements OnInit {
 
 
   deleteEmployee(id: number) {
-    if (confirm('Delete this employee?')) {
-      this.empService.deleteEmployee(id).subscribe(res => {
+    Swal.fire({
+      title:'Are you sure?',
+      text:'Do you really want to delete this employee?',
+      icon:'warning',
+      showCancelButton:true,
+      confirmButtonText:'Yes Delete',
+      cancelButtonText:'No'
+    }).then((result)=>{
+      if(result.isConfirmed){
+        this.empService.deleteEmployee(id).subscribe(res => {
         Swal.fire({
     title:'success',
     text:'Employee Deleted',
@@ -73,7 +81,8 @@ export class EmpMangement implements OnInit {
   });
         this.getEmployees();
       });
-    }
+      }
+    });
   }
 
 
@@ -86,7 +95,7 @@ openEditModal(content: any, emp: any) {
     this.empForm.emp_DOB = this.empForm.emp_DOB.split('T')[0];
   }
 
-  this.modalService.open(content, { size: 'lg' });
+  this.modalService.open(content, { size: 'md' });
 }
 
 updateEmployee(modal: any) {
@@ -118,8 +127,9 @@ updateEmployee(modal: any) {
 }
 
 openAddModal(content: any) {
+  
   this.empForm = this.getEmptyEmployee();
-  this.modalService.open(content, { size: 'lg' });
+  this.modalService.open(content, { size: 'md' });
 }
 
 

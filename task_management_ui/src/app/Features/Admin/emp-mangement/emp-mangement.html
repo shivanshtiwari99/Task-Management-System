@@ -12,7 +12,7 @@
       <input type="text" class="form-control" placeholder="Search..." [(ngModel)]="searchText"
         (input)="filterEmployees()">
 
-      <input type="button" value="+ Add Task" 
+      <input type="button" value="+ Add" 
       class="col-sm-4 btn btnAdd text-light" (click)="openAddModal(addModal)" />
     </div>
 
@@ -69,16 +69,16 @@
 
 <!-- Modal -->
 <!-- ADD MODAL -->
-<ng-template #addModal let-modal>
+<ng-template #addModal let-modal class="w-50">
 
-  <div class="modal-header">
+  <div class="modal-header text-light">
     <h5>Add Employee</h5>
     <button type="button" class="btn-close" (click)="modal.dismiss()"></button>
   </div>
 
   <div class="modal-body">
 
-    <div class="row g-3">
+    <div class="row g-1">
 
       <input class="form-control" placeholder="Name" [(ngModel)]="empForm.emp_Name">
       <input class="form-control" placeholder="Email" [(ngModel)]="empForm.emp_Email">
@@ -106,7 +106,7 @@
 <!-- EDIT MODAL -->
 <ng-template #editModal let-modal>
 
-  <div class="modal-header">
+  <div class="modal-header text-light">
     <h5>Update Employee</h5>
     <button type="button" class="btn-close" (click)="modal.dismiss()"></button>
   </div>

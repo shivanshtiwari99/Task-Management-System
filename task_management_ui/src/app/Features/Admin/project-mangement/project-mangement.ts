@@ -57,11 +57,18 @@ export class ProjectManagement implements OnInit {
       p.p_Title.toLowerCase().includes(this.searchText.toLowerCase())
     );
   }
-
   // 🔹 Delete
   deleteProject(id: number) {
-    if (confirm('Delete this project?')) {
-      this.projectService.deleteProject(id).subscribe(res => {
+    Swal.fire({
+      title:'Are you sure?',
+      text:'Do you want to delete this project?',
+      icon:'warning',
+      showCancelButton:true,
+      confirmButtonText:'Yes,Delete',
+      cancelButtonText:'No'
+    }).then((result)=>{
+      if(result.isConfirmed){
+        this.projectService.deleteProject(id).subscribe(res => {
         Swal.fire({
     title:'success',
     text:'Project Deleted Successfully',
@@ -69,14 +76,15 @@ export class ProjectManagement implements OnInit {
   });
         this.getProjects();
       });
-    }
+      }
+    });
   }
 
   // 🔹 Open Add
   openAddModal(content: any) {
     this.projectForm = this.getEmptyProject();
     this.selectedFile = null;
-    this.modalService.open(content, { size: 'lg' });
+    this.modalService.open(content, { size: 'md' });
   }
 
   // 🔹 Save
@@ -116,7 +124,7 @@ export class ProjectManagement implements OnInit {
       this.projectForm.p_CompletionDate = this.projectForm.p_CompletionDate.split('T')[0];
     }
 
-    this.modalService.open(content, { size: 'lg' });
+    this.modalService.open(content, { size: 'md' });
   }
 
   // 🔹 Update

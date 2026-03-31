@@ -3,33 +3,25 @@
   "WorkspaceRootPath": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C2ADDC11-DC5D-462B-B1A1-26F152DC8654}|..\\Infrastructure_Layer\\Infrastructure_Layer.csproj|c:\\users\\webdev\\onedrive\\desktop\\shivansh\\task_management\\backend\\infrastructure_layer\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F81A6EF5-F6C2-44BC-8FC3-9FAA58683BA1}|..\\Application_Layer\\Application_Layer.csproj|c:\\users\\webdev\\onedrive\\desktop\\shivansh\\task_management\\backend\\application_layer\\sevices\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F81A6EF5-F6C2-44BC-8FC3-9FAA58683BA1}|..\\Application_Layer\\Application_Layer.csproj|c:\\users\\webdev\\onedrive\\desktop\\shivansh\\task_management\\backend\\application_layer\\sevices\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F81A6EF5-F6C2-44BC-8FC3-9FAA58683BA1}|..\\Application_Layer\\Application_Layer.csproj|c:\\users\\webdev\\onedrive\\desktop\\shivansh\\task_management\\backend\\application_layer\\interface\\irejectedtaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7B9A0DDB-0D87-4E3C-8F82-F216FC992EAB}|task_management.csproj|c:\\users\\webdev\\onedrive\\desktop\\shivansh\\task_management\\backend\\task_management\\controllers\\admin\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7B9A0DDB-0D87-4E3C-8F82-F216FC992EAB}|task_management.csproj|solutionrelative:controllers\\admin\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7B9A0DDB-0D87-4E3C-8F82-F216FC992EAB}|task_management.csproj|c:\\users\\webdev\\onedrive\\desktop\\shivansh\\task_management\\backend\\task_management\\controllers\\employee\\empcountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B9A0DDB-0D87-4E3C-8F82-F216FC992EAB}|task_management.csproj|solutionrelative:controllers\\employee\\empcountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F81A6EF5-F6C2-44BC-8FC3-9FAA58683BA1}|..\\Application_Layer\\Application_Layer.csproj|c:\\users\\webdev\\onedrive\\desktop\\shivansh\\task_management\\backend\\application_layer\\sevices\\rejectedtaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{7B9A0DDB-0D87-4E3C-8F82-F216FC992EAB}|task_management.csproj|c:\\users\\webdev\\onedrive\\desktop\\shivansh\\task_management\\backend\\task_management\\controllers\\employee\\emptaskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B9A0DDB-0D87-4E3C-8F82-F216FC992EAB}|task_management.csproj|solutionrelative:controllers\\employee\\emptaskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F81A6EF5-F6C2-44BC-8FC3-9FAA58683BA1}|..\\Application_Layer\\Application_Layer.csproj|c:\\users\\webdev\\onedrive\\desktop\\shivansh\\task_management\\backend\\application_layer\\interface\\irejectedtaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C2ADDC11-DC5D-462B-B1A1-26F152DC8654}|..\\Infrastructure_Layer\\Infrastructure_Layer.csproj|c:\\users\\webdev\\onedrive\\desktop\\shivansh\\task_management\\backend\\infrastructure_layer\\repositories\\rejectedtaskrepositiory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F81A6EF5-F6C2-44BC-8FC3-9FAA58683BA1}|..\\Application_Layer\\Application_Layer.csproj|c:\\users\\webdev\\onedrive\\desktop\\shivansh\\task_management\\backend\\application_layer\\dtos\\rejectedtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7B9A0DDB-0D87-4E3C-8F82-F216FC992EAB}|task_management.csproj|c:\\users\\webdev\\onedrive\\desktop\\shivansh\\task_management\\backend\\task_management\\controllers\\employee\\empcountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7B9A0DDB-0D87-4E3C-8F82-F216FC992EAB}|task_management.csproj|solutionrelative:controllers\\employee\\empcountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7B9A0DDB-0D87-4E3C-8F82-F216FC992EAB}|task_management.csproj|c:\\users\\webdev\\onedrive\\desktop\\shivansh\\task_management\\backend\\task_management\\controllers\\admin\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B9A0DDB-0D87-4E3C-8F82-F216FC992EAB}|task_management.csproj|solutionrelative:controllers\\admin\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -39,7 +31,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 12,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -71,75 +63,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EmployeeService.cs",
-              "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Sevices\\EmployeeService.cs",
-              "RelativeDocumentMoniker": "..\\Application_Layer\\Sevices\\EmployeeService.cs",
-              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Sevices\\EmployeeService.cs",
-              "RelativeToolTip": "..\\Application_Layer\\Sevices\\EmployeeService.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAUwCUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T11:09:22.381Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Sevices\\AuthService.cs",
-              "RelativeDocumentMoniker": "..\\Application_Layer\\Sevices\\AuthService.cs",
-              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Sevices\\AuthService.cs",
-              "RelativeToolTip": "..\\Application_Layer\\Sevices\\AuthService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T11:09:22.509Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "RejectedTaskRepositiory.cs",
-              "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Infrastructure_Layer\\Repositories\\RejectedTaskRepositiory.cs",
-              "RelativeDocumentMoniker": "..\\Infrastructure_Layer\\Repositories\\RejectedTaskRepositiory.cs",
-              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Infrastructure_Layer\\Repositories\\RejectedTaskRepositiory.cs",
-              "RelativeToolTip": "..\\Infrastructure_Layer\\Repositories\\RejectedTaskRepositiory.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAADgvykAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T11:09:22.517Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "RejectedTaskService.cs",
-              "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Sevices\\RejectedTaskService.cs",
-              "RelativeDocumentMoniker": "..\\Application_Layer\\Sevices\\RejectedTaskService.cs",
-              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Sevices\\RejectedTaskService.cs",
-              "RelativeToolTip": "..\\Application_Layer\\Sevices\\RejectedTaskService.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAWwBQAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T11:09:22.521Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "TaskController.cs",
-              "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\Controllers\\Admin\\TaskController.cs",
-              "RelativeDocumentMoniker": "Controllers\\Admin\\TaskController.cs",
-              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\Controllers\\Admin\\TaskController.cs",
-              "RelativeToolTip": "Controllers\\Admin\\TaskController.cs",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAkwF8AAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T11:09:22.524Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "TaskRepository.cs",
-              "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Infrastructure_Layer\\Repositories\\TaskRepository.cs",
-              "RelativeDocumentMoniker": "..\\Infrastructure_Layer\\Repositories\\TaskRepository.cs",
-              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Infrastructure_Layer\\Repositories\\TaskRepository.cs",
-              "RelativeToolTip": "..\\Infrastructure_Layer\\Repositories\\TaskRepository.cs",
-              "ViewState": "AgIAAOIAAAAAAAAAAAAkwPQAAAAZAAAAAAAAAA==",
+              "Title": "empCountController.cs",
+              "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\Controllers\\Employee\\empCountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Employee\\empCountController.cs",
+              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\Controllers\\Employee\\empCountController.cs",
+              "RelativeToolTip": "Controllers\\Employee\\empCountController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIAwwBgAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T11:09:22.528Z",
+              "WhenOpened": "2026-03-30T13:17:42.883Z",
               "EditorCaption": ""
             },
             {
@@ -148,35 +80,64 @@
               "Title": "IRejectedTaskRepository.cs",
               "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Interface\\IRejectedTaskRepository.cs",
               "RelativeDocumentMoniker": "..\\Application_Layer\\Interface\\IRejectedTaskRepository.cs",
-              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Interface\\IRejectedTaskRepository.cs",
-              "RelativeToolTip": "..\\Application_Layer\\Interface\\IRejectedTaskRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Interface\\IRejectedTaskRepository.cs*",
+              "RelativeToolTip": "..\\Application_Layer\\Interface\\IRejectedTaskRepository.cs*",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowAkAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T11:09:22.56Z"
+              "WhenOpened": "2026-03-30T13:17:17.556Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "RejectedTaskDTO.cs",
-              "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\DTOs\\RejectedTaskDTO.cs",
-              "RelativeDocumentMoniker": "..\\Application_Layer\\DTOs\\RejectedTaskDTO.cs",
-              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\DTOs\\RejectedTaskDTO.cs",
-              "RelativeToolTip": "..\\Application_Layer\\DTOs\\RejectedTaskDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAARAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "RejectedTaskService.cs",
+              "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Sevices\\RejectedTaskService.cs",
+              "RelativeDocumentMoniker": "..\\Application_Layer\\Sevices\\RejectedTaskService.cs",
+              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Application_Layer\\Sevices\\RejectedTaskService.cs",
+              "RelativeToolTip": "..\\Application_Layer\\Sevices\\RejectedTaskService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAApwBkAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T11:09:22.564Z"
+              "WhenOpened": "2026-03-30T13:17:00.978Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "empCountController.cs",
-              "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\Controllers\\Employee\\empCountController.cs",
-              "RelativeDocumentMoniker": "Controllers\\Employee\\empCountController.cs",
-              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\Controllers\\Employee\\empCountController.cs",
-              "RelativeToolTip": "Controllers\\Employee\\empCountController.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBYAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "RejectedTaskRepositiory.cs",
+              "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Infrastructure_Layer\\Repositories\\RejectedTaskRepositiory.cs",
+              "RelativeDocumentMoniker": "..\\Infrastructure_Layer\\Repositories\\RejectedTaskRepositiory.cs",
+              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\Infrastructure_Layer\\Repositories\\RejectedTaskRepositiory.cs*",
+              "RelativeToolTip": "..\\Infrastructure_Layer\\Repositories\\RejectedTaskRepositiory.cs*",
+              "ViewState": "AgIAADgAAAAAAAAAAAAMwEAAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T11:09:22.568Z"
+              "WhenOpened": "2026-03-30T13:06:40.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "empTaskController.cs",
+              "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\Controllers\\Employee\\empTaskController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Employee\\empTaskController.cs",
+              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\Controllers\\Employee\\empTaskController.cs*",
+              "RelativeToolTip": "Controllers\\Employee\\empTaskController.cs*",
+              "ViewState": "AgIAACgAAAAAAAAAAAApwDQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T12:52:43.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\Controllers\\Admin\\TaskController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Admin\\TaskController.cs",
+              "ToolTip": "C:\\Users\\WebDev\\OneDrive\\Desktop\\Shivansh\\Task_Management\\Backend\\task_management\\Controllers\\Admin\\TaskController.cs",
+              "RelativeToolTip": "Controllers\\Admin\\TaskController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T11:40:57.403Z",
+              "EditorCaption": ""
             }
           ]
         }
